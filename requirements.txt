@@ -1,0 +1,7 @@
+streamlit
+numpy>=2.0,<2.4
+pandas
+matplotlib
+rasterio
+pyproj
+pysheds==0.5
